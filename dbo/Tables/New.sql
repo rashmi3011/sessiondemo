@@ -1,0 +1,4 @@
+CREATE TABLE [dbo].[New]
+(
+  [Id] INT NOT NULL PRIMARY KEY
+)
